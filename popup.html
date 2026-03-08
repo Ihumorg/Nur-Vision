@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 300px; padding: 15px; font-family: sans-serif; background: #f4f4f4; }
+    h3 { color: #2c3e50; text-align: center; border-bottom: 2px solid #27ae60; padding-bottom: 10px; }
+    .option { margin: 10px 0; background: white; padding: 10px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    label { font-weight: bold; cursor: pointer; display: block; }
+    small { display: block; color: #7f8c8d; margin-top: 5px; font-size: 12px; }
+    button { width: 100%; padding: 10px; background: #27ae60; color: white; border: none; border-radius: 5px; cursor: pointer; margin-top: 15px; }
+    button:hover { background: #219150; }
+    #status { text-align: center; color: green; margin-top: 10px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h3>Project Nur Vision</h3>
+  
+  <div class="option">
+    <label>
+      <input type="radio" name="mode" value="all_blur">
+      Strict Protection
+    </label>
+    <small>Hides ALL images with random colors. (View button included)</small>
+  </div>
+
+  <div class="option">
+    <label>
+      <input type="radio" name="mode" value="ai_blur">
+      AI Protection (Smart)
+    </label>
+    <small>Only blocks Haram images using AI. (View button included)</small>
+  </div>
+
+  <div class="option">
+    <label>
+      <input type="radio" name="mode" value="strict_block">
+      Total Block (No Mercy)
+    </label>
+    <small>Blocks Haram images completely. NO view button.</small>
+  </div>
+
+  <button id="saveBtn">Save Settings</button>
+  <div id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
